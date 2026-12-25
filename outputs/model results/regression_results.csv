@@ -1,0 +1,2 @@
+model,features,test_size,random_state,MAE,RMSE,R2
+Random Forest Regression,"platform, genre, year, publisher",0.2,42,0.5181135620032568,1.9310347221139745,0.11245606928767282
