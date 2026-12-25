@@ -63,13 +63,13 @@ Data visualization was used to explore video game sales patterns, identify marke
 
 ### Sales Performance by Genre
 
-![Video Game Sales by Genre](sales_by_genre.png)
+<img width="2969" height="1765" alt="sales_by_genre" src="https://github.com/user-attachments/assets/2f81bd99-006a-4a32-9f03-2c352bca8611" />
 
 This visualization compares sales performance across different video game genres and helps identify genres with stronger market performance.
 
 ### Correlation Analysis
 
-![Correlation Heatmap](correlation_heatmap.png)
+<img width="2357" height="1766" alt="correlation_heatmap" src="https://github.com/user-attachments/assets/d9082560-e1ee-4c5a-9fbb-a14b06ad6590" />
 
 The correlation heatmap illustrates relationships among numerical variables and supports the investigation of potential factors associated with video game sales.
 
