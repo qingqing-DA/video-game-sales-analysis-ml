@@ -57,21 +57,37 @@ Using Python and its data science ecosystem, this project combines exploratory d
 - Developed correlation heatmaps to explore relationships between variables.
 - Generated trend charts to communicate market insights.
 
-## 5. Key Skills Demonstrated
+## 5. Data Visualization & Analytical Insights
+
+Data visualization was used to explore video game sales patterns, identify market trends, and investigate relationships between variables.
+
+### Sales Performance by Genre
+
+![Video Game Sales by Genre](sales_by_genre.png)
+
+This visualization compares sales performance across different video game genres and helps identify genres with stronger market performance.
+
+### Correlation Analysis
+
+![Correlation Heatmap](correlation_heatmap.png)
+
+The correlation heatmap illustrates relationships among numerical variables and supports the investigation of potential factors associated with video game sales.
+
+## 6. Key Skills Demonstrated
 
 - Data Cleaning & Data Preprocessing
 - Exploratory Data Analysis (EDA)
 - Descriptive and Statistical Analysis
-- Hypothesis Testing
+- Correlation Analysis & Hypothesis Testing
 - Regression & Classification
 - Model Evaluation & Cross-Validation
 - Data Visualization & Interpretation
 - Python Programming
 
-## 6. Repository Structure
+## 7. Repository Structure
 
 See the project folders for the dataset, Jupyter notebooks, Python source code, visualizations, and analytical reports.
 
-## 7. Conclusion
+## 8. Conclusion
 
 This project demonstrates the application of data analytics and machine learning techniques to real-world market data, highlighting the value of statistical analysis, predictive modeling, and data visualization in supporting data-driven decision-making.
